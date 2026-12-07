@@ -1,0 +1,8 @@
+# Tidak perlu ikut diunggah ke GitHub
+__pycache__/
+*.pyc
+.claude/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

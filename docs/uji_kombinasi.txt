@@ -1,0 +1,255 @@
+﻿                                kombinasi                    status rentang Silhouette k=2..20
+               SVD 100 | euclidean + ward                        ok             0.011 .. 0.031
+           SVD 100 | euclidean + complete                        ok            -0.007 .. 0.010
+            SVD 100 | euclidean + average                        ok             0.018 .. 0.028
+             SVD 100 | euclidean + single                        ok            -0.116 .. 0.017
+           SVD 100 | euclidean + weighted                        ok             0.008 .. 0.034
+           SVD 100 | euclidean + centroid                        ok            -0.097 .. 0.023
+             SVD 100 | euclidean + median                        ok            -0.135 .. 0.025
+                  SVD 100 | cosine + ward ditolak (hanya Euclidean)                          -
+              SVD 100 | cosine + complete                        ok            -0.020 .. 0.017
+               SVD 100 | cosine + average                        ok             0.031 .. 0.055
+                SVD 100 | cosine + single                        ok            -0.219 .. 0.030
+              SVD 100 | cosine + weighted                        ok             0.007 .. 0.043
+              SVD 100 | cosine + centroid ditolak (hanya Euclidean)                          -
+                SVD 100 | cosine + median ditolak (hanya Euclidean)                          -
+               SVD 100 | cityblock + ward ditolak (hanya Euclidean)                          -
+           SVD 100 | cityblock + complete                        ok             0.000 .. 0.023
+            SVD 100 | cityblock + average                        ok             0.026 .. 0.071
+             SVD 100 | cityblock + single                        ok            -0.070 .. 0.085
+           SVD 100 | cityblock + weighted                        ok            -0.009 .. 0.071
+           SVD 100 | cityblock + centroid ditolak (hanya Euclidean)                          -
+             SVD 100 | cityblock + median ditolak (hanya Euclidean)                          -
+         SVD 100 | minkowski p=1.0 + ward ditolak (hanya Euclidean)                          -
+     SVD 100 | minkowski p=1.0 + complete                        ok             0.000 .. 0.023
+      SVD 100 | minkowski p=1.0 + average                        ok             0.026 .. 0.071
+       SVD 100 | minkowski p=1.0 + single                        ok            -0.070 .. 0.085
+     SVD 100 | minkowski p=1.0 + weighted                        ok            -0.009 .. 0.071
+     SVD 100 | minkowski p=1.0 + centroid ditolak (hanya Euclidean)                          -
+       SVD 100 | minkowski p=1.0 + median ditolak (hanya Euclidean)                          -
+         SVD 100 | minkowski p=2.0 + ward ditolak (hanya Euclidean)                          -
+     SVD 100 | minkowski p=2.0 + complete                        ok            -0.007 .. 0.010
+      SVD 100 | minkowski p=2.0 + average                        ok             0.018 .. 0.028
+       SVD 100 | minkowski p=2.0 + single                        ok            -0.116 .. 0.017
+     SVD 100 | minkowski p=2.0 + weighted                        ok             0.008 .. 0.034
+     SVD 100 | minkowski p=2.0 + centroid ditolak (hanya Euclidean)                          -
+       SVD 100 | minkowski p=2.0 + median ditolak (hanya Euclidean)                          -
+         SVD 100 | minkowski p=3.0 + ward ditolak (hanya Euclidean)                          -
+     SVD 100 | minkowski p=3.0 + complete                        ok             0.006 .. 0.020
+      SVD 100 | minkowski p=3.0 + average                        ok             0.022 .. 0.051
+       SVD 100 | minkowski p=3.0 + single                        ok           -0.158 .. -0.023
+     SVD 100 | minkowski p=3.0 + weighted                        ok             0.011 .. 0.035
+     SVD 100 | minkowski p=3.0 + centroid ditolak (hanya Euclidean)                          -
+       SVD 100 | minkowski p=3.0 + median ditolak (hanya Euclidean)                          -
+         SVD 100 | minkowski p=4.5 + ward ditolak (hanya Euclidean)                          -
+     SVD 100 | minkowski p=4.5 + complete                        ok             0.001 .. 0.028
+      SVD 100 | minkowski p=4.5 + average                        ok             0.039 .. 0.098
+       SVD 100 | minkowski p=4.5 + single                        ok           -0.180 .. -0.009
+     SVD 100 | minkowski p=4.5 + weighted                        ok             0.026 .. 0.072
+     SVD 100 | minkowski p=4.5 + centroid ditolak (hanya Euclidean)                          -
+       SVD 100 | minkowski p=4.5 + median ditolak (hanya Euclidean)                          -
+               SVD 100 | chebyshev + ward ditolak (hanya Euclidean)                          -
+           SVD 100 | chebyshev + complete                        ok             0.001 .. 0.021
+            SVD 100 | chebyshev + average                        ok             0.037 .. 0.118
+             SVD 100 | chebyshev + single                        ok            -0.213 .. 0.175
+           SVD 100 | chebyshev + weighted                        ok             0.011 .. 0.116
+           SVD 100 | chebyshev + centroid ditolak (hanya Euclidean)                          -
+             SVD 100 | chebyshev + median ditolak (hanya Euclidean)                          -
+             SVD 100 | correlation + ward ditolak (hanya Euclidean)                          -
+         SVD 100 | correlation + complete                        ok            -0.020 .. 0.012
+          SVD 100 | correlation + average                        ok             0.028 .. 0.055
+           SVD 100 | correlation + single                        ok            -0.215 .. 0.029
+         SVD 100 | correlation + weighted                        ok             0.022 .. 0.055
+         SVD 100 | correlation + centroid ditolak (hanya Euclidean)                          -
+           SVD 100 | correlation + median ditolak (hanya Euclidean)                          -
+                SVD 50 | euclidean + ward                        ok             0.039 .. 0.079
+            SVD 50 | euclidean + complete                        ok             0.006 .. 0.020
+             SVD 50 | euclidean + average                        ok             0.034 .. 0.081
+              SVD 50 | euclidean + single                        ok            -0.153 .. 0.000
+            SVD 50 | euclidean + weighted                        ok             0.017 .. 0.051
+            SVD 50 | euclidean + centroid                        ok            -0.163 .. 0.025
+              SVD 50 | euclidean + median                        ok            -0.187 .. 0.014
+                   SVD 50 | cosine + ward ditolak (hanya Euclidean)                          -
+               SVD 50 | cosine + complete                        ok            -0.007 .. 0.034
+                SVD 50 | cosine + average                        ok             0.050 .. 0.132
+                 SVD 50 | cosine + single                        ok           -0.281 .. -0.006
+               SVD 50 | cosine + weighted                        ok             0.032 .. 0.087
+               SVD 50 | cosine + centroid ditolak (hanya Euclidean)                          -
+                 SVD 50 | cosine + median ditolak (hanya Euclidean)                          -
+                SVD 50 | cityblock + ward ditolak (hanya Euclidean)                          -
+            SVD 50 | cityblock + complete                        ok             0.015 .. 0.058
+             SVD 50 | cityblock + average                        ok             0.031 .. 0.099
+              SVD 50 | cityblock + single                        ok            -0.146 .. 0.048
+            SVD 50 | cityblock + weighted                        ok             0.043 .. 0.077
+            SVD 50 | cityblock + centroid ditolak (hanya Euclidean)                          -
+              SVD 50 | cityblock + median ditolak (hanya Euclidean)                          -
+          SVD 50 | minkowski p=1.0 + ward ditolak (hanya Euclidean)                          -
+      SVD 50 | minkowski p=1.0 + complete                        ok             0.015 .. 0.058
+       SVD 50 | minkowski p=1.0 + average                        ok             0.031 .. 0.099
+        SVD 50 | minkowski p=1.0 + single                        ok            -0.146 .. 0.048
+      SVD 50 | minkowski p=1.0 + weighted                        ok             0.043 .. 0.077
+      SVD 50 | minkowski p=1.0 + centroid ditolak (hanya Euclidean)                          -
+        SVD 50 | minkowski p=1.0 + median ditolak (hanya Euclidean)                          -
+          SVD 50 | minkowski p=2.0 + ward ditolak (hanya Euclidean)                          -
+      SVD 50 | minkowski p=2.0 + complete                        ok             0.006 .. 0.020
+       SVD 50 | minkowski p=2.0 + average                        ok             0.034 .. 0.081
+        SVD 50 | minkowski p=2.0 + single                        ok            -0.153 .. 0.000
+      SVD 50 | minkowski p=2.0 + weighted                        ok             0.017 .. 0.051
+      SVD 50 | minkowski p=2.0 + centroid ditolak (hanya Euclidean)                          -
+        SVD 50 | minkowski p=2.0 + median ditolak (hanya Euclidean)                          -
+          SVD 50 | minkowski p=3.0 + ward ditolak (hanya Euclidean)                          -
+      SVD 50 | minkowski p=3.0 + complete                        ok             0.010 .. 0.030
+       SVD 50 | minkowski p=3.0 + average                        ok             0.032 .. 0.066
+        SVD 50 | minkowski p=3.0 + single                        ok           -0.176 .. -0.031
+      SVD 50 | minkowski p=3.0 + weighted                        ok             0.002 .. 0.059
+      SVD 50 | minkowski p=3.0 + centroid ditolak (hanya Euclidean)                          -
+        SVD 50 | minkowski p=3.0 + median ditolak (hanya Euclidean)                          -
+          SVD 50 | minkowski p=4.5 + ward ditolak (hanya Euclidean)                          -
+      SVD 50 | minkowski p=4.5 + complete                        ok             0.015 .. 0.037
+       SVD 50 | minkowski p=4.5 + average                        ok             0.030 .. 0.066
+        SVD 50 | minkowski p=4.5 + single                        ok           -0.206 .. -0.061
+      SVD 50 | minkowski p=4.5 + weighted                        ok             0.018 .. 0.048
+      SVD 50 | minkowski p=4.5 + centroid ditolak (hanya Euclidean)                          -
+        SVD 50 | minkowski p=4.5 + median ditolak (hanya Euclidean)                          -
+                SVD 50 | chebyshev + ward ditolak (hanya Euclidean)                          -
+            SVD 50 | chebyshev + complete                        ok             0.008 .. 0.027
+             SVD 50 | chebyshev + average                        ok             0.023 .. 0.063
+              SVD 50 | chebyshev + single                        ok           -0.262 .. -0.104
+            SVD 50 | chebyshev + weighted                        ok            -0.047 .. 0.049
+            SVD 50 | chebyshev + centroid ditolak (hanya Euclidean)                          -
+              SVD 50 | chebyshev + median ditolak (hanya Euclidean)                          -
+              SVD 50 | correlation + ward ditolak (hanya Euclidean)                          -
+          SVD 50 | correlation + complete                        ok            -0.007 .. 0.022
+           SVD 50 | correlation + average                        ok             0.062 .. 0.118
+            SVD 50 | correlation + single                        ok           -0.292 .. -0.006
+          SVD 50 | correlation + weighted                        ok             0.037 .. 0.087
+          SVD 50 | correlation + centroid ditolak (hanya Euclidean)                          -
+            SVD 50 | correlation + median ditolak (hanya Euclidean)                          -
+                SVD 20 | euclidean + ward                        ok             0.087 .. 0.176
+            SVD 20 | euclidean + complete                        ok             0.043 .. 0.156
+             SVD 20 | euclidean + average                        ok             0.098 .. 0.182
+              SVD 20 | euclidean + single                        ok            -0.233 .. 0.023
+            SVD 20 | euclidean + weighted                        ok             0.064 .. 0.162
+            SVD 20 | euclidean + centroid                        ok            -0.202 .. 0.027
+              SVD 20 | euclidean + median                        ok            -0.236 .. 0.016
+                   SVD 20 | cosine + ward ditolak (hanya Euclidean)                          -
+               SVD 20 | cosine + complete                        ok             0.051 .. 0.224
+                SVD 20 | cosine + average                        ok             0.156 .. 0.279
+                 SVD 20 | cosine + single                        ok            -0.418 .. 0.026
+               SVD 20 | cosine + weighted                        ok             0.058 .. 0.175
+               SVD 20 | cosine + centroid ditolak (hanya Euclidean)                          -
+                 SVD 20 | cosine + median ditolak (hanya Euclidean)                          -
+                SVD 20 | cityblock + ward ditolak (hanya Euclidean)                          -
+            SVD 20 | cityblock + complete                        ok             0.053 .. 0.136
+             SVD 20 | cityblock + average                        ok             0.086 .. 0.171
+              SVD 20 | cityblock + single                        ok            -0.236 .. 0.045
+            SVD 20 | cityblock + weighted                        ok             0.047 .. 0.151
+            SVD 20 | cityblock + centroid ditolak (hanya Euclidean)                          -
+              SVD 20 | cityblock + median ditolak (hanya Euclidean)                          -
+          SVD 20 | minkowski p=1.0 + ward ditolak (hanya Euclidean)                          -
+      SVD 20 | minkowski p=1.0 + complete                        ok             0.053 .. 0.136
+       SVD 20 | minkowski p=1.0 + average                        ok             0.086 .. 0.171
+        SVD 20 | minkowski p=1.0 + single                        ok            -0.236 .. 0.045
+      SVD 20 | minkowski p=1.0 + weighted                        ok             0.047 .. 0.151
+      SVD 20 | minkowski p=1.0 + centroid ditolak (hanya Euclidean)                          -
+        SVD 20 | minkowski p=1.0 + median ditolak (hanya Euclidean)                          -
+          SVD 20 | minkowski p=2.0 + ward ditolak (hanya Euclidean)                          -
+      SVD 20 | minkowski p=2.0 + complete                        ok             0.043 .. 0.156
+       SVD 20 | minkowski p=2.0 + average                        ok             0.098 .. 0.182
+        SVD 20 | minkowski p=2.0 + single                        ok            -0.233 .. 0.023
+      SVD 20 | minkowski p=2.0 + weighted                        ok             0.064 .. 0.162
+      SVD 20 | minkowski p=2.0 + centroid ditolak (hanya Euclidean)                          -
+        SVD 20 | minkowski p=2.0 + median ditolak (hanya Euclidean)                          -
+          SVD 20 | minkowski p=3.0 + ward ditolak (hanya Euclidean)                          -
+      SVD 20 | minkowski p=3.0 + complete                        ok             0.029 .. 0.160
+       SVD 20 | minkowski p=3.0 + average                        ok             0.089 .. 0.187
+        SVD 20 | minkowski p=3.0 + single                        ok           -0.262 .. -0.001
+      SVD 20 | minkowski p=3.0 + weighted                        ok             0.050 .. 0.157
+      SVD 20 | minkowski p=3.0 + centroid ditolak (hanya Euclidean)                          -
+        SVD 20 | minkowski p=3.0 + median ditolak (hanya Euclidean)                          -
+          SVD 20 | minkowski p=4.5 + ward ditolak (hanya Euclidean)                          -
+      SVD 20 | minkowski p=4.5 + complete                        ok             0.035 .. 0.108
+       SVD 20 | minkowski p=4.5 + average                        ok             0.094 .. 0.187
+        SVD 20 | minkowski p=4.5 + single                        ok           -0.269 .. -0.039
+      SVD 20 | minkowski p=4.5 + weighted                        ok             0.040 .. 0.122
+      SVD 20 | minkowski p=4.5 + centroid ditolak (hanya Euclidean)                          -
+        SVD 20 | minkowski p=4.5 + median ditolak (hanya Euclidean)                          -
+                SVD 20 | chebyshev + ward ditolak (hanya Euclidean)                          -
+            SVD 20 | chebyshev + complete                        ok             0.032 .. 0.087
+             SVD 20 | chebyshev + average                        ok             0.086 .. 0.165
+              SVD 20 | chebyshev + single                        ok            -0.324 .. 0.041
+            SVD 20 | chebyshev + weighted                        ok             0.026 .. 0.125
+            SVD 20 | chebyshev + centroid ditolak (hanya Euclidean)                          -
+              SVD 20 | chebyshev + median ditolak (hanya Euclidean)                          -
+              SVD 20 | correlation + ward ditolak (hanya Euclidean)                          -
+          SVD 20 | correlation + complete                        ok             0.040 .. 0.232
+           SVD 20 | correlation + average                        ok             0.165 .. 0.284
+            SVD 20 | correlation + single                        ok            -0.423 .. 0.013
+          SVD 20 | correlation + weighted                        ok             0.094 .. 0.231
+          SVD 20 | correlation + centroid ditolak (hanya Euclidean)                          -
+            SVD 20 | correlation + median ditolak (hanya Euclidean)                          -
+          TF-IDF murni | euclidean + ward                        ok            -0.001 .. 0.019
+      TF-IDF murni | euclidean + complete                        ok            -0.008 .. 0.002
+       TF-IDF murni | euclidean + average                        ok             0.006 .. 0.020
+        TF-IDF murni | euclidean + single                        ok            -0.046 .. 0.009
+      TF-IDF murni | euclidean + weighted                        ok             0.003 .. 0.015
+      TF-IDF murni | euclidean + centroid                        ok            -0.008 .. 0.020
+        TF-IDF murni | euclidean + median                        ok            -0.058 .. 0.018
+             TF-IDF murni | cosine + ward ditolak (hanya Euclidean)                          -
+         TF-IDF murni | cosine + complete                        ok           -0.068 .. -0.000
+          TF-IDF murni | cosine + average                        ok             0.007 .. 0.038
+           TF-IDF murni | cosine + single                        ok            -0.091 .. 0.015
+         TF-IDF murni | cosine + weighted                        ok             0.007 .. 0.038
+         TF-IDF murni | cosine + centroid ditolak (hanya Euclidean)                          -
+           TF-IDF murni | cosine + median ditolak (hanya Euclidean)                          -
+          TF-IDF murni | cityblock + ward ditolak (hanya Euclidean)                          -
+      TF-IDF murni | cityblock + complete                        ok             0.077 .. 0.305
+       TF-IDF murni | cityblock + average                        ok             0.301 .. 0.395
+        TF-IDF murni | cityblock + single                        ok             0.289 .. 0.395
+      TF-IDF murni | cityblock + weighted                        ok             0.229 .. 0.395
+      TF-IDF murni | cityblock + centroid ditolak (hanya Euclidean)                          -
+        TF-IDF murni | cityblock + median ditolak (hanya Euclidean)                          -
+    TF-IDF murni | minkowski p=1.0 + ward ditolak (hanya Euclidean)                          -
+TF-IDF murni | minkowski p=1.0 + complete                        ok             0.077 .. 0.305
+ TF-IDF murni | minkowski p=1.0 + average                        ok             0.301 .. 0.395
+  TF-IDF murni | minkowski p=1.0 + single                        ok             0.289 .. 0.395
+TF-IDF murni | minkowski p=1.0 + weighted                        ok             0.229 .. 0.395
+TF-IDF murni | minkowski p=1.0 + centroid ditolak (hanya Euclidean)                          -
+  TF-IDF murni | minkowski p=1.0 + median ditolak (hanya Euclidean)                          -
+    TF-IDF murni | minkowski p=2.0 + ward ditolak (hanya Euclidean)                          -
+TF-IDF murni | minkowski p=2.0 + complete                        ok            -0.008 .. 0.002
+ TF-IDF murni | minkowski p=2.0 + average                        ok             0.006 .. 0.020
+  TF-IDF murni | minkowski p=2.0 + single                        ok            -0.046 .. 0.009
+TF-IDF murni | minkowski p=2.0 + weighted                        ok             0.003 .. 0.015
+TF-IDF murni | minkowski p=2.0 + centroid ditolak (hanya Euclidean)                          -
+  TF-IDF murni | minkowski p=2.0 + median ditolak (hanya Euclidean)                          -
+    TF-IDF murni | minkowski p=3.0 + ward ditolak (hanya Euclidean)                          -
+TF-IDF murni | minkowski p=3.0 + complete                        ok            -0.009 .. 0.027
+ TF-IDF murni | minkowski p=3.0 + average                        ok             0.029 .. 0.147
+  TF-IDF murni | minkowski p=3.0 + single                        ok             0.002 .. 0.063
+TF-IDF murni | minkowski p=3.0 + weighted                        ok             0.026 .. 0.147
+TF-IDF murni | minkowski p=3.0 + centroid ditolak (hanya Euclidean)                          -
+  TF-IDF murni | minkowski p=3.0 + median ditolak (hanya Euclidean)                          -
+    TF-IDF murni | minkowski p=4.5 + ward ditolak (hanya Euclidean)                          -
+TF-IDF murni | minkowski p=4.5 + complete                        ok             0.005 .. 0.049
+ TF-IDF murni | minkowski p=4.5 + average                        ok             0.083 .. 0.235
+  TF-IDF murni | minkowski p=4.5 + single                        ok             0.031 .. 0.115
+TF-IDF murni | minkowski p=4.5 + weighted                        ok             0.046 .. 0.235
+TF-IDF murni | minkowski p=4.5 + centroid ditolak (hanya Euclidean)                          -
+  TF-IDF murni | minkowski p=4.5 + median ditolak (hanya Euclidean)                          -
+          TF-IDF murni | chebyshev + ward ditolak (hanya Euclidean)                          -
+      TF-IDF murni | chebyshev + complete                        ok             0.012 .. 0.181
+       TF-IDF murni | chebyshev + average                        ok             0.149 .. 0.341
+        TF-IDF murni | chebyshev + single                        ok             0.017 .. 0.100
+      TF-IDF murni | chebyshev + weighted                        ok             0.055 .. 0.341
+      TF-IDF murni | chebyshev + centroid ditolak (hanya Euclidean)                          -
+        TF-IDF murni | chebyshev + median ditolak (hanya Euclidean)                          -
+        TF-IDF murni | correlation + ward ditolak (hanya Euclidean)                          -
+    TF-IDF murni | correlation + complete                        ok            -0.020 .. 0.014
+     TF-IDF murni | correlation + average                        ok             0.014 .. 0.033
+      TF-IDF murni | correlation + single                        ok            -0.088 .. 0.001
+    TF-IDF murni | correlation + weighted                        ok             0.006 .. 0.033
+    TF-IDF murni | correlation + centroid ditolak (hanya Euclidean)                          -
+      TF-IDF murni | correlation + median ditolak (hanya Euclidean)                          -
+
+156 kombinasi sah berjalan tanpa galat, 96 kombinasi tidak sah ditolak, 518 detik.

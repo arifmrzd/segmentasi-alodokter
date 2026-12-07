@@ -1,0 +1,34 @@
+# Warna diambil dari arsiran Tabel 3.1 skripsi. Rincian token: docs/token_desain.md
+[theme]
+base = "light"
+primaryColor = "#215868"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF7F9"
+textColor = "#0F282F"
+linkColor = "#215868"
+borderColor = "#B6DDE8"
+showWidgetBorder = true
+baseRadius = "small"
+font = "sans-serif"
+headingFont = "serif"
+codeFont = "monospace"
+baseFontSize = 16
+headingFontSizes = ["32px", "24px", "20px"]
+headingFontWeights = [600, 600, 600]
+dataframeHeaderBackgroundColor = "#EDF7F9"
+dataframeHeaderTextColor = "#143740"
+blueColor = "#215868"
+blueBackgroundColor = "#DAEEF3"
+blueTextColor = "#143740"
+
+[theme.sidebar]
+backgroundColor = "#EDF7F9"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#B6DDE8"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = true
+
+[server]
+maxUploadSize = 50
