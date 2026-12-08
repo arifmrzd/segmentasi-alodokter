@@ -61,9 +61,8 @@ scripts/            buat_verifikasi.py, uji_kombinasi.py, ambil_screenshot.ps1
 
 Tema dan rekomendasi setiap cluster disimpan di `core/thesis.py` (`REKOMENDASI`, sama dengan Tabel 4.38) dan hanya
 ditampilkan pada segmentasi skripsi (Euclidean + Ward, k = 10). Kolom konstruk TAM dominan diambil dari
-`KONSTRUK_DOMINAN`; selama masih kosong, nilainya dihitung dari lembar pengkode dan kunci yang diunggah di halaman
-Pemetaan TAM. Setelah pengodean selesai, isi `KONSTRUK_DOMINAN` dengan konstruk dominan Tabel 4.24, misalnya
-`{10: "TEK", 3: "HRG"}`.
+`KONSTRUK_DOMINAN`, yang berisi konstruk dominan Tabel 4.24 dari kode akhir tiga pengkode (Fleiss' kappa 0,748).
+Bila dikosongkan, nilainya dihitung dari lembar pengkode dan kunci yang diunggah di halaman Pemetaan TAM.
 
 ## Verifikasi
 
@@ -75,5 +74,7 @@ python scripts/uji_kombinasi.py        # semua jarak × linkage × ruang fitur, 
 ## Catatan
 
 - Aplikasi tidak mengklasifikasikan sentimen; rating hanya konteks.
+- Lembar pengkode dan kunci yang diunggah di halaman Pemetaan TAM disimpan di `.simpanan/` saat dibuka lewat localhost,
+  jadi tetap ada setelah refresh. Di versi online berkas hanya bertahan selama sesi agar tidak terlihat pengunjung lain.
 - Pohon linkage dibangun dari `pdist` pada vektor, sama seperti `AgglomerativeClustering` di notebook skripsi, agar
   pembagian pada jarak yang sama persis tetap identik.

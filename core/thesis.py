@@ -186,6 +186,9 @@ REKOMENDASI = {
          "dan dukungan nomor luar negeri"),
 }
 
-# Konstruk TAM dominan per cluster dari kode akhir (Tabel 4.24). Diisi setelah pengodean tiga pengkode selesai,
-# misalnya {10: "TEK", 3: "HRG"}. Selama kosong, dashboard memakai hasil unggahan di halaman Pemetaan TAM.
-KONSTRUK_DOMINAN: dict[int, str] = {}
+# Konstruk TAM dominan per cluster dari kode akhir tiga pengkode (Tabel 4.24; Fleiss' kappa 0,748).
+# Bila dikosongkan, dashboard memakai hasil unggahan di halaman Pemetaan TAM.
+KONSTRUK_DOMINAN: dict[int, str] = {
+    1: "PU", 2: "PU", 3: "LAY", 4: "LAY", 5: "LAY",
+    6: "PU", 7: "LAY", 8: "LAY", 9: "LAY", 10: "TEK",
+}

@@ -108,6 +108,11 @@ def dominant(prop: pd.DataFrame) -> dict[int, str]:
 
 
 def construct_label(codes: str) -> str:
-    """'LAY' -> 'LAY (Kualitas interaksi layanan)'; 'LAY/TEK' -> gabungan keduanya."""
+    """'LAY' -> 'Kualitas interaksi layanan (LAY)'; 'LAY/TEK' -> gabungan keduanya."""
     names = {c[0]: c[1] for c in TAM_CODES}
-    return "; ".join(f"{c} ({names.get(c, c)})" for c in codes.split("/"))
+
+    def one(c: str) -> str:
+        name = names.get(c, c)
+        return name if name.endswith(f"({c})") else f"{name} ({c})"
+
+    return "; ".join(one(c) for c in codes.split("/"))

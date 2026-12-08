@@ -112,12 +112,12 @@ h1, h2, h3, h4 {{color: {COLOR['text']}; letter-spacing: -0.01em;}}
   margin: {SPACE['sm']}px 0; padding: 0; background: {TEAL['100']}; border: 1px solid {TEAL['100']};
   border-radius: {RADIUS['md']}px; overflow: hidden;}}
 .stats-1 {{--n: 1;}} .stats-2 {{--n: 2;}} .stats-3 {{--n: 3;}} .stats-5 {{--n: 5;}}
-.stat {{flex: 1 1 calc((100% - var(--n) * 1px) / var(--n)); min-width: 0; margin: 0;
+.stat {{container-type: inline-size; flex: 1 1 calc((100% - var(--n) * 1px) / var(--n)); min-width: 0; margin: 0;
   background: {COLOR['surface']}; padding: {SPACE['md']}px {SPACE['lg']}px;}}
 .stat dt {{margin: 0; color: {COLOR['text_muted']}; font-size: {TYPE_SCALE['label']}px; font-weight: 600;
   line-height: 1.3;}}
 .stat dd {{margin: 0;}}
-.stat .stat-value {{margin-top: {SPACE['sm']}px; color: {COLOR['text']}; font-size: {TYPE_SCALE['stat']}px;
+.stat .stat-value {{margin-top: {SPACE['sm']}px; color: {COLOR['text']}; font-size: min({TYPE_SCALE['stat']}px, 17cqi);
   font-weight: 600; line-height: 1.1; letter-spacing: -0.01em; font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;}}
 .stat .stat-note {{margin-top: {SPACE['sm']}px; color: {COLOR['text_muted']}; font-size: {TYPE_SCALE['caption']}px;
@@ -134,13 +134,13 @@ h1, h2, h3, h4 {{color: {COLOR['text']}; letter-spacing: -0.01em;}}
   h1 {{font-size: {TYPE_SCALE['h1'] - 4}px !important;}}
   .stats {{--n: 2;}}
   .kw {{grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); grid-template-rows: none !important;}}
-  .stat .stat-value {{font-size: {TYPE_SCALE['stat'] - 4}px;}}
+  .stat .stat-value {{font-size: min({TYPE_SCALE['stat'] - 4}px, 17cqi);}}
 }}
 @media (max-width: 420px) {{
   h1 {{font-size: {TYPE_SCALE['h2']}px !important;}}
   .sec-head h3 {{font-size: {TYPE_SCALE['h3'] - 2}px;}}
   .stat {{padding: {SPACE['sm']}px {SPACE['md']}px;}}
-  .stat .stat-value {{font-size: {TYPE_SCALE['stat'] - 8}px;}}
+  .stat .stat-value {{font-size: min({TYPE_SCALE['stat'] - 8}px, 17cqi);}}
   .kw li {{grid-template-columns: minmax(5rem, 8rem) minmax(0, 1fr) 3rem; gap: {SPACE['sm']}px;}}
 }}
 

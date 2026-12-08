@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 
 from core import clustering as C
-from core import pipeline, tam, ui
+from core import pipeline, simpanan, tam, ui
 from core.thesis import KONSTRUK_DOMINAN, REKOMENDASI
 
 st.title("Profil cluster")
@@ -29,12 +29,13 @@ if a.df["score"].notna().any():
               ("Rating 1–2", f"{ui.idn(row['Rating 1-2 (%)'], 1)}%", "porsi ulasan berating rendah")]
 ui.stats(items)
 
+uploaded = simpanan.dominant()
+
 
 def konstruk(c: int) -> tuple[str, str]:
     """Konstruk TAM dominan dan sumbernya: Tabel 4.24 bila sudah diisi, lalu hasil unggahan halaman Pemetaan TAM."""
     if KONSTRUK_DOMINAN.get(c):
         return tam.construct_label(KONSTRUK_DOMINAN[c]), "Konstruk dominan dari kode akhir pada Tabel 4.24."
-    uploaded = st.session_state.get("tam_dominan") or {}
     if c in uploaded:
         return (tam.construct_label(uploaded[c]),
                 "Konstruk dominan dihitung dari lembar pengkode dan kunci peneliti yang diunggah di halaman Pemetaan TAM.")

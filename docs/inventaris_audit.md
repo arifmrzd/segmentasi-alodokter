@@ -39,7 +39,7 @@ korelasi cophenetic, elbow, atau Davies-Bouldin.
 ### Interpretasi
 Top 10 kata kunci TF-IDF per cluster, 5 ulasan terdekat centroid (ruang SVD), distribusi rating sebagai konteks.
 Pengodean TAM (30 ulasan per cluster, 3 pengkode, Fleiss' kappa, suara terbanyak) direncanakan
-di Bab III; hasilnya belum ada di Bab IV dan lembar pengkode masih kosong.
+di Bab III; hasilnya ada di Tabel 4.23 (Fleiss' kappa 0,748, substansial) dan Tabel 4.24 (konstruk dominan per cluster).
 
 ### Daftar visual
 | No | Jenis | Isi | Fungsi | Di aplikasi |
