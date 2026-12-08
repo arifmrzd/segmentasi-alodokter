@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 
 from core import simpanan, tam, ui
-from core.thesis import TAM_CODES
+from core.thesis import KODE_DISKUSI, TAM_CODES
 
 st.title("Pemetaan TAM")
 st.markdown('<p class="lead">Tema tiap cluster dikode ke konstruk TAM oleh tiga pengkode. Kesepakatan diukur '
@@ -79,11 +79,15 @@ ui.table(res["levels"], "tam_levels", "kesepakatan_per_ulasan",
 
 if key_file:
     key = tam.read_key_sheet(next(iter(key_file.values())))
-    prop = tam.proportion_by_cluster(res["complete"], key)
+    final, discussed = tam.apply_discussion(res["complete"], KODE_DISKUSI)
+    prop = tam.proportion_by_cluster(final, key)
     if not prop.empty:
         prop["Dominan"] = prop["Cluster"].map(tam.dominant(prop))
         bar = ui.header("Tabel 4.24", "Proporsi konstruk per cluster (%)")
         ui.table(prop, "tam_prop", "proporsi_konstruk_per_cluster",
                  formats={c: (lambda v: ui.idn(v, 1)) for c in tam.CODES}, actions=bar)
-        st.caption("Dihitung dari berkas yang diunggah. Rekomendasi di halaman Profil cluster tetap memakai konstruk "
-                   "dominan Tabel 4.24 di skripsi.")
+        note = (f"Ulasan nomor {', '.join(map(str, sorted(KODE_DISKUSI)))} memakai kode hasil diskusi pengkode. "
+                if discussed else
+                f"{unresolved} ulasan tanpa kode mayoritas tidak diikutkan. " if unresolved else "")
+        st.caption(note + "Dihitung dari berkas yang diunggah. Rekomendasi di halaman Profil cluster tetap memakai "
+                   "konstruk dominan Tabel 4.24 di skripsi.")

@@ -86,6 +86,20 @@ def agreement(coders: dict[str, pd.DataFrame]) -> dict:
             "fleiss": fleiss, "levels": levels}
 
 
+def apply_discussion(final: pd.DataFrame, codes: dict[int, str]) -> tuple[pd.DataFrame, bool]:
+    """Isi kode akhir ulasan tanpa mayoritas dengan kode hasil diskusi.
+
+    Hanya dipakai bila nomor ulasan tanpa mayoritas sama persis dengan nomor pada `codes`; selain itu data dikembalikan
+    apa adanya. Nilai kedua menandai apakah kode diskusi dipakai.
+    """
+    out = final.copy()
+    mask = out["kode_akhir"] == UNRESOLVED
+    if not codes or not mask.any() or set(out.loc[mask, "no"]) != set(codes):
+        return out, False
+    out.loc[mask, "kode_akhir"] = out.loc[mask, "no"].map(codes)
+    return out, True
+
+
 def proportion_by_cluster(final: pd.DataFrame, key: pd.DataFrame) -> pd.DataFrame:
     df = final.merge(key, on="no", how="inner")
     df = df[df["kode_akhir"] != UNRESOLVED]

@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 import streamlit as st
 
 from core import tam
+from core.thesis import KODE_DISKUSI
 
 PENGKODE, KUNCI = "pengkode", "kunci"
 _ROOT = Path(__file__).resolve().parent.parent / ".simpanan"
@@ -53,5 +54,6 @@ def dominant() -> dict[int, str]:
     res = tam.agreement({name: tam.read_coder_sheet(raw) for name, raw in sheets.items()})
     if res["complete"].empty:
         return {}
-    prop = tam.proportion_by_cluster(res["complete"], tam.read_key_sheet(next(iter(key.values()))))
+    final, _ = tam.apply_discussion(res["complete"], KODE_DISKUSI)
+    prop = tam.proportion_by_cluster(final, tam.read_key_sheet(next(iter(key.values()))))
     return {} if prop.empty else tam.dominant(prop)

@@ -192,3 +192,8 @@ KONSTRUK_DOMINAN: dict[int, str] = {
     1: "PU", 2: "PU", 3: "LAY", 4: "LAY", 5: "LAY",
     6: "PU", 7: "LAY", 8: "LAY", 9: "LAY", 10: "TEK",
 }
+
+# Kode akhir hasil diskusi tiga pengkode untuk ulasan yang ketiga kodenya berbeda (nomor ulasan pada lembar pengkode;
+# berkas diskusi_tanpa_mayoritas.csv, Bab IV). Dipakai hanya bila ulasan tanpa mayoritas pada lembar yang diunggah
+# sama persis dengan ulasan ini, sehingga lembar uji lain tidak ikut terpengaruh.
+KODE_DISKUSI: dict[int, str] = {46: "PEOU", 99: "PRV", 149: "PU"}

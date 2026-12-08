@@ -63,6 +63,8 @@ Tema dan rekomendasi setiap cluster disimpan di `core/thesis.py` (`REKOMENDASI`,
 ditampilkan pada segmentasi skripsi (Euclidean + Ward, k = 10). Kolom konstruk TAM dominan diambil dari
 `KONSTRUK_DOMINAN`, yang berisi konstruk dominan Tabel 4.24 dari kode akhir tiga pengkode (Fleiss' kappa 0,748).
 Bila dikosongkan, nilainya dihitung dari lembar pengkode dan kunci yang diunggah di halaman Pemetaan TAM.
+Kode hasil diskusi untuk tiga ulasan yang ketiga kodenya berbeda disimpan di `KODE_DISKUSI` (nomor 46, 99, dan 149)
+dan dipakai pada proporsi konstruk bila lembar yang diunggah memuat ulasan tanpa mayoritas yang sama.
 
 ## Verifikasi
 
