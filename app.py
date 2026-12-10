@@ -1,9 +1,6 @@
 ﻿"""Dashboard skripsi: Segmentasi Ulasan Pengguna Alodokter dengan Agglomerative Hierarchical Clustering.
-
-Jalankan dengan: streamlit run app.py
 """
 import streamlit as st
-
 from core import sidebar, theme
 
 st.set_page_config(page_title="Segmentasi Ulasan Alodokter", layout="wide", initial_sidebar_state="auto")
