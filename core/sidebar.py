@@ -16,17 +16,11 @@ def init_state() -> None:
         st.session_state.setdefault(k, v)
 
 
-def _forget_config_widgets() -> None:
-    for k in _CFG_KEYS:
-        st.session_state.pop(k, None)
-
-
 def reset_to_thesis() -> None:
     for k, v in _KEYS.items():
         st.session_state[k] = v
     st.session_state["set_source"] = "skripsi"
     st.session_state["set_height"] = None
-    _forget_config_widgets()
 
 
 def _on_config(key: str) -> None:
@@ -39,7 +33,6 @@ def _on_explore() -> None:
         if (s["set_metric"], s["set_method"]) not in C.THESIS_CONFIGS:
             s["set_metric"], s["set_method"] = DEFAULTS["metric"], DEFAULTS["method"]
         s["set_min_pct"], s["set_max_pct"] = DEFAULTS["min_pct"], DEFAULTS["max_pct"]
-    _forget_config_widgets()
 
 
 def _configs(explore: bool) -> list[tuple[str, str]]:
@@ -120,9 +113,12 @@ def render() -> None:
         cur = (s["set_metric"], s["set_method"])
         if cur not in options:
             s["set_metric"], s["set_method"] = cur = (DEFAULTS["metric"], DEFAULTS["method"])
-            _forget_config_widgets()
         key = _CFG_KEYS[int(explore)]
-        st.selectbox("Konfigurasi AHC", options, index=options.index(cur) if cur in options else 0, key=key,
+        # Nilai widget ditulis ulang lewat session state; menghapus key saja membuat browser tetap menampilkan dan
+        # mengirim pilihan lama, sehingga tombol Kembalikan ke pengaturan skripsi tidak berbekas di sidebar.
+        if s.get(key) != cur:
+            s[key] = cur
+        st.selectbox("Konfigurasi AHC", options, key=key,
                      format_func=lambda c: C.config_label(*c), on_change=_on_config, args=(key,),
                      help="Lima konfigurasi yang diuji di skripsi. Terpilih: Euclidean + Ward.")
         if s["set_cut_mode"] == "height":
